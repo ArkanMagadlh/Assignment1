@@ -2,6 +2,7 @@
   <library name="biuoop-1.4">
     <CLASSES>
       <root url="jar://$USER_HOME$/Downloads/biuoop-1.4.jar!/" />
+      <root url="jar://$PROJECT_DIR$/libs/biuoop-1.4.jar!/" />
     </CLASSES>
     <JAVADOC />
     <SOURCES />
